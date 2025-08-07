@@ -1,0 +1,30 @@
+Docker Assignment - 1
+
+📌 Objective:
+1. Pull the Ubuntu container
+2. Run the container and map port 80 to the local machine
+3. Install Apache2 inside the container
+4. Start the Apache2 service
+5. Access Apache default page from your browser
+
+---
+
+## 🧱 Step-by-step Instructions:
+
+### 1. Pull the Ubuntu image:
+
+```bash
+docker pull ubuntu
+
+## run the docker file in interactive mode
+docker run -it -p 80:80 --name apache-container ubuntu
+
+## Now you are Inside the container, update packages and install Apache2:
+apt update 
+apt install apache2 -y 
+
+## after installing apache 2 start the service 
+service apache2 start
+
+## Now verify from browser
+http://localhost
