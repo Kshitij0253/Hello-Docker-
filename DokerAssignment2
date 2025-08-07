@@ -1,0 +1,23 @@
+Docker Assignment - 2
+
+📌 Objective:
+1. Save the image created in assignment 1 as a Docker image
+2. Launch container from this new image and map the port to 81
+3. Go inside the container and start the Apache2 service
+4. Check if you are able to access it on the browser
+
+
+---
+## 🧱 Step-by-step Instructions:
+
+### 1.Commit the running container as a custom image:
+docker commit apache-container apache-custom
+
+### 2.Run a new container from the custom image with port 81 mapped:
+docker run -it -p 81:80 --name apache81 apache-custom
+
+### 3. Inside the container, start the Apache2 service:
+service apache2 start
+
+Step 4:- Test on our localmachine
+http:localhost:81
